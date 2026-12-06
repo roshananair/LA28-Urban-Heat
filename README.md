@@ -9,17 +9,17 @@ This notebook visualises Summer surface temperatures around the land-based venue
 ## Repository Structure
 LA28-Urban-Heat/
 
-├── urban-heat.ipynb (Notebook)
-        
-├── README.md
-        
-└── .gitignore (Contains Data Folder)
+    urban-heat.ipynb (Notebook)
 
-    └── data/
+    README.md
 
-        ├── la28-facilities.csv (LA28 Competition Facilities with Coordinates)
+    .gitignore (Contains Data Folder)
 
-        └── tl_2026_us_uac20.shp (U.S. Census Bureau 2026 TIGER/Line Urban Areas' Polygon Boundaries)
+        data/
+
+            la28-facilities.csv (LA28 Competition Facilities with Coordinates)
+            
+            tl_2026_us_uac20.shp (U.S. Census Bureau 2026 TIGER/Line Urban Areas' Polygon Boundaries)
 
 ## Data
 
