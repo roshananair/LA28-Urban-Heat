@@ -1,6 +1,6 @@
 # Urban Heat at the LA28 Olympic Venues
 
-![LA28 Olympics & Paralympics](images\2028_Summer_Olympics_Logo.svg)
+![LA28 Olympics & Paralympics](./images/2028_Summer_Olympics_Logo.svg)
 
 ## About
 
