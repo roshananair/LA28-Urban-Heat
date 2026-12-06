@@ -7,19 +7,13 @@
 This notebook visualises Summer surface temperatures around the land-based venues for the LA28 Summer Olympic Games. Using Landsat 8 Collection 2 Level 2 imagery from August of 2026, the analysis compares surface temperatures within 500 metres of each facility with the mean urban surface temperature for the Los Angeles-Long Beach-Anaheim area to inform which facilites are the most in need of heat mitigation planning.
 
 ## Repository Structure
-LA28-Urban-Heat/
-
-    urban-heat.ipynb (Notebook)
-
-    README.md
-
-    .gitignore (Contains Data Folder)
-
-        data/
-
-            la28-facilities.csv (LA28 Competition Facilities with Coordinates)
-            
-            tl_2026_us_uac20.shp (U.S. Census Bureau 2026 TIGER/Line Urban Areas' Polygon Boundaries)
+ - LA28-Urban-Heat/
+     - urban-heat.ipynb (Notebook)
+     - README.md
+     - .gitignore (Contains Data Folder)
+         - data/
+             - la28-facilities.csv (LA28 Competition Facilities with Coordinates)
+             - tl_2026_us_uac20.shp (U.S. Census Bureau 2026 TIGER/Line Urban Areas' Polygon Boundaries)
 
 ## Data
 
