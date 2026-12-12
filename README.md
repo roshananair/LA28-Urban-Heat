@@ -2,6 +2,8 @@
 
 ![LA28 Olympics & Paralympics](./images/2028_Summer_Olympics_Logo.svg)
 
+**Author**: [Roshan Andres Nair](https://github.com/roshananair)
+
 ## About
 This project maps Summer land surface temperatures around the land-based venues for the LA28 Summer Olympic Games. Using Landsat 8 Collection 2 Level-2 imagery from August of 2026, it compares surface temperatures within 500 metres of each venue with the mean urban surface temperature for the Los Angeles-Long Beach-Anaheim metropolitan area to identify which facilities are the most in need of heat mitigation planning.
 
